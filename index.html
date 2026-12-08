@@ -1914,7 +1914,7 @@ try{
   const pivot=new THREE.Group();scene.add(pivot);
   const size=()=>{const w=box.clientWidth,h=box.clientHeight;if(!w||!h)return;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()};
   const ro=new ResizeObserver(size);ro.observe(box);
-  new GLTFLoader().load('/_blob/cb427caa2a79ab820eb77bd43da6dafd',g=>{
+  new GLTFLoader().load('av3d.glb',g=>{
     const m=g.scene,an=r.capabilities.getMaxAnisotropy(),meshes=[];let tris=0,verts=0;
     m.traverse(o=>{if(!o.isMesh)return;meshes.push(o);o.castShadow=true;
       const mt=o.material;mt.metalness=0;mt.metalnessMap=null;mt.roughness=1;mt.needsUpdate=true;
